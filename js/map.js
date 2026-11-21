@@ -13,6 +13,13 @@ const locations = [
     image: '../assets/img/shibuya_crossing.jpg',
     movie:'Weathering with You'  
   },  
+  { name: 'DOCOMO Tower',
+    id: 'docomo-tower',
+    lat: 35.68455803190809, 
+    lng: 139.7030743676526,
+    image: '../assets/img/docomo.jpg',
+    movie:'Your Name'   
+  },
   { name: 'Busta Shinjuku',
     id: 'busta-shinjuku',
     lat: 35.68868333776064, 
@@ -21,7 +28,7 @@ const locations = [
     movie:'Suzume'   
   },  
   { name: 'Yunika Vision',
-    id; 'yunika-vision',
+    id: 'yunika-vision',
     lat: 35.69398751376701,
     lng: 139.70061736319636,
     image: '../assets/img/yunika.jpg',
@@ -46,7 +53,7 @@ const locations = [
     id: 'mufg-stadium',
     lat: 35.677959719769845, 
     lng: 139.71451643378205,
-    image: '../assets/img/stadium.jpeg',
+    image: '../assets/img/stadium.jpg',
     movie:'Weathering with You' 
   },  
   { name: 'Meiji Memorial Picture Gallery',
@@ -85,13 +92,6 @@ const locations = [
     lat: 35.68146221847785,
     lng: 139.76702920997994, 
     image: '../assets/img/ameyoko.jpg',
-    movie:'Suzume'   
-  },
-  { name: 'Hijiri Bridge',
-    id: 'hijiri-bridge',
-    lat: 35.69981616854073, 
-    lng: 139.76549646306987,
-    image: '../assets/img/hijiri.jpg',
     movie:'Suzume'   
   },
   { name: 'Ameyoko Shopping Street',

@@ -70,7 +70,7 @@ const locations = {
         qr_image:["../assets/img/QR_rondcafe.png"],
         near_station: ["Direct access from Nogizaka Station (Tokyo Metro Chiyoda Line)"],
         best_time: ["During the daytime"],
-        admission: ["Free (food and drinks extra)"],
+        admission: ["Free to visit (food and drinks extra)"],
 
         texts: {
             brief:    { 
@@ -325,31 +325,37 @@ const locations = {
         fun_fact: ['Before Busta Shinjuku opened, transferring from JR Shinjuku Station to a highway bus stop could take up to about 14 minutes, but now it takes only about one minute.']
     },
 
-    "hijiri-bridge": {
-        title: "Hijiri Bridge",
-        images: ["hijiri.jpg", "hijiri2.jpg", "hijiri3.jpg", "hijiri4.jpg", "hijiri5.jpg", "hijiri6.jpg", "hijiri7.jpg"],
+    "docomo-tower": {
+        title: "DOCOMO Tower",
+        images: ["docomo.jpg", "docomo2.jpg"],
+        qr_image:["../assets/img/QR_docomo.png"],
+        near_station: ["About 2 minute-walk from Yoyogi Station"],
+        best_time: ["Twilight"],
+        admission: ["Free to visit"],
         texts: {
             brief:  {
-                    beginner:"", 
-                    general:"",
-                    expert:""},
+                    beginner:"Docomo Tower is a very tall skyscraper in Shibuya, Tokyo, standing 240 meters high beside the train tracks near Yoyogi Station, and although it looks like a regular office tower, its main job is to hold equipment for mobile phone signals.", 
+                    general:"Docomo Tower, officially the NTT Docomo Yoyogi Building, is a 240-meter skyscraper in Shibuya completed in 2000 and owned by NTT Docomo, Japan’s largest mobile carrier, which uses it to house telecommunications equipment and to relay mobile signals.",
+                    expert:"Docomo Tower has a standard height of 240 meters, measured to the top of its stepped crown, and a total height of 272 meters including a 32-meter mast, yet it contains only 27 stories because of its unusual structure."},
             standard:{
-                    beginner:"", 
-                    general:"",
-                    expert:""},
+                    beginner:"Docomo Tower is designed in the Art Deco style of New York skyscrapers from the 1930s, such as the Empire State Building, which has earned it the nickname “the Empire State Building of Shinjuku,” and although a tower of this height would normally have 50 to 55 floors, Docomo Tower has only 25 floors that people can actually use, because its upper half is built differently from an ordinary office building.", 
+                    general:"Docomo Tower stands on a triangular site at Sendagaya 5-chome in Shibuya, with the Saikyo, Shonan-Shinjuku, Chuo, Sobu, and Yamanote lines running along its west side, JR Yoyogi Station about 100 meters to the southwest across the tracks, and Shinjuku Gyoen just over 100 meters to the east, while the Shinjuku skyscraper cluster lies about 800 meters away, far enough that it does not block the signals the tower relays.",
+                    expert:"Docomo Tower combines an actual building inside its outer wall with a steel tower above it, each making up roughly half of the total height, and because the wall covers both parts, the structure looks like an ordinary building with usable floors all the way to the top, although the windows on its north and south faces correspond to 27 floors, the east and west faces show 33 rows of windows, six of them purely decorative, and the section above about 150 meters has no windows at all."},
             indepth:{
-                    beginner:"", 
-                    general:"",
-                    expert:""},
+                    beginner:"Inside Docomo Tower, the floors up to the 14th are offices, including a call center for NTT Docomo’s sales agents, and the 15th to 25th floors are machine rooms full of Docomo’s communication equipment, while the steel tower above has no elevator, so reaching the top would take 570 steps, about the same as climbing a normal 50-story building, and although the top has an outdoor terrace like the Empire State Building, Docomo Tower has no observation deck, and people outside the company generally cannot enter.", 
+                    general:"The upper half of Docomo Tower is a steel tower that supports microwave parabolic antennas, which are exposed outside the outer wall, visible at the stepped top, and used to relay mobile signals, and because the building is used only for NTT Docomo’s own operations, with no office space leased to other companies, Docomo Tower is not the company’s headquarters despite its name, which are located in the upper floors of Sanno Park Tower in Chiyoda.",
+                    expert:"Docomo Tower’s building structure, which occupies roughly the lower half of the overall height, has its roof above the 25th floor, with two further stories lacking full floor slabs built on either side above that roof, while most of the steel frame of the tower above is covered by the outer wall and leaves a large hollow space containing only a few pillars and cables, and this arrangement explains why a structure with a 240-meter standard height and a 272-meter total height contains only 27 stories."},
 
         },
         metadata: {
-            film:"Suzume",
-            year:"2022",
-            address: "",
-            scene: "",
-            angle: ""
-        }
+            film:"Your Name",
+            year:"2016",
+            address: "5-24-10 Sendagaya, Shibuya",
+            scene: "After the date between Taki and Miki, the Docomo Tower and the Tokyo cityscape appear",
+            angle: "From the pedestrian bridge near JR Shinanomachi Station, looking up toward the northwest to west"
+        },
+        fun_fact: ['Docomo Tower is called “large-zone base station” whose antennas, placed about 220 meters up, support emergency communications, including for the police and fire services, during disasters such as earthquakes.']
+
     },
     "ameyoko-street": {
         title: "Ameyoko Shpping Street",
