@@ -166,8 +166,7 @@ body {
  
 
 
-.intro,
-.tour {
+.intro {
   display: flex;
   justify-content: space-between;
   gap: 400px;
@@ -178,13 +177,26 @@ body {
   padding: 60px 32px;
   background-color: #e9ebed;
   color: #0f1318;
+
+}
+
+.tour {
+  display: flex;
+  justify-content: space-between;
+  gap: 400px;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  align-items: center;
+  padding: 60px 32px;
+  background-color: #e9ebed;
+  color: #0f1318;
 }
 
 .intro-title,
 .guided-tour  {
   display: flex;
   align-items: center;
-  margin: 0 0 16px 0;
   font-family: monospace;
   font-size: 14px;
   letter-spacing: 0.2em;
@@ -257,7 +269,7 @@ body {
 }
 
 .film-title {
-  flex: 1;                              /* 余った幅を使い、年と矢印を右端に押しやる */
+  flex: 1;                              /* 余った幅を使い、年を右端に押しやる */
   font-size: 28px;
   font-weight: bold;
 }
@@ -270,6 +282,53 @@ body {
 
 
 
+
+
+.narrative-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 60%;
+}
+
+.nara1,
+.nara2 {
+  background: #ffffff;
+  border: 1px solid #dfe3e8;
+  border-left: 4px solid #1c2e40;       /* 左のアクセント線 */
+  border-radius: 8px;
+  padding: 16px 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nara1:hover,
+.nara2:hover {
+  transform: translateY(-2px);           /* ほんの少し浮く */
+  box-shadow: 0 6px 16px rgba(28, 46, 64, 0.12);
+}
+
+.nara1 h5,
+.nara2 h5 {
+  margin: 0 0 8px 0;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  color: #1c2e40;
+}
+
+.nara1 p,
+.nara2 p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: #4a5560;
+}
+
+.naraspan {
+  margin-right: 10px;
+}
+
+
 /** ══════════════════════════════════════════
                   MAP PAGE
 ══════════════════════════════════════════ **/
@@ -277,20 +336,49 @@ body {
 .map-title h1 {
   text-align: center;
   margin-top: 50px;
-  margin-bottom: 10px;
   color: #2c3e50;
   font-family: Georgia, 'Times New Roman', Times, serif;
   font-weight: bold;
 }
 
 
+/* 地図とボタンを横並びにする親要素 */
+.map-container {
+  display: flex;             /* 横並びにする */
+  align-items: flex-start;   /* 上端を揃える（中央揃えなら center に変更） */
+  gap: 24px;                 /* 地図とボタンの間の余白 */
+  margin: 60px 70px;
+}
+
+/* 左側：地図の枠 */
 .map-wrap {
-  width: 70%;                           /* 左右に、合計15%の余白 */
-  height: 65vh;    /* 画面の高さ − ナビバー − 上下の余白 */
-  margin: 4rem auto 2rem;                   
+  width: 58%;                /* 画面幅の55% */
+  height: 65vh;
   overflow: hidden;
   border: 2px solid #2c3e50; 
   border-radius: 8px;
+  flex-shrink: 0;            /* 画面が狭くなっても地図が勝手に縮まないようにする */
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+}
+
+
+
+.narrative-btn {
+  flex: 1;                 /* ★追加：空いているスペースを2つのボタンで1:1（均等）に分け合う */
+  padding: 12px 16px;      /* 上下の余白を少し増やして押しやすく大きくする */
+  text-align: center;      /* 文字を真ん中に揃える */
+  border: 2px solid #2c3e50;
+  background-color: #ffffff;
+  color: #2c3e50;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;         /* 文字も少し大きく */
+  transition: 0.2s;
 }
 
 #map {
@@ -333,20 +421,59 @@ body {
 }
 
 .map-button .btn {
-  background: #2c3e50;
-  color: #fff;
+  background: #f6f8fa;
+  color: #2c3e50;
   border: 2px solid #2c3e50;
   border-radius: 999px;       /* 丸いカプセル型 */
   padding: 8px 24px;
   font-weight: bold;
+  margin-bottom: 50px;
   transition: background 0.2s ease, color 0.2s ease;
 }
 
 .map-button .btn:hover {
-  background: #fff;
-  color: #2c3e50;
+  background: #2c3e50;
+  color: #fff;
   border-color: #2c3e50;
 }
+
+
+
+/* 右側のエリア全体（ボタン＋解説文を縦に積む） */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+  max-width: 550px; /* 文章が広がりすぎないように制限 */
+}
+
+/* ボタンの並び */
+.narrative-button {
+  display: flex;
+  gap: 16px;
+}
+
+/* 選択中のボタンを目立たせる */
+.narrative-btn.active {
+  background-color: #2c3e50;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* ボタン下の解説ボックス */
+#info-box {
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+#location-info {
+  margin-top: 12px;
+  padding-top: 19px;
+  border-top: 1px solid #ddd;
+}
+
 
 #info-image {
   width: 100%;         /* 親(#info-panel)の幅いっぱいまで広がる、それ以上ははみ出ない */
@@ -403,7 +530,9 @@ body {
 ══════════════════════════════════════════ **/
 
 
-.location-title h1 {
+.location-title h1,
+.about-title,
+.documentation-title {
   text-align: center;
   margin-top: 50px;
   margin-bottom: 50px;
@@ -582,6 +711,188 @@ body {
 
 
 
+/** ══════════════════════════════════════════
+       About Page
+══════════════════════════════════════════ **/
+
+.about-container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.about-container h1 {
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 40px;
+  color: #2c3e50;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: bold;
+}
+
+.about-page {
+  background: #ffffff;
+  border: 1px solid #dfe3e8;
+  width: 90%;
+  max-width: 820px;
+  border-radius: 12px;
+  margin: 0 auto 60px auto; /* 左右autoで綺麗に中央寄せ */
+  padding: 36px 40px;
+  box-shadow: 0 4px 20px rgba(44, 62, 80, 0.04);
+}
+
+/* セクション見出し（h2）の統一デザイン */
+.about-page h2 {
+  color: #2c3e50;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: bold;
+  font-size: 1.35rem;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* 1. About LMML & Author */
+.about-intro {
+  padding: 20px 24px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.about-intro p {
+  font-size: 0.95rem;
+  color: #334155;
+  line-height: 1.7;
+}
+
+.about-intro .author-note {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+/* 2. Featured Films */
+.film-item {
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  border-left: 3px solid #2c3e50;
+  background-color: #f8fafc;
+  border-radius: 0 8px 8px 0;
+}
+
+.film-item:last-child {
+  margin-bottom: 0;
+}
+
+.film-item h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.film-year {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #64748b;
+}
+
+.film-item p {
+  font-size: 0.92rem;
+  color: #475569;
+  line-height: 1.65;
+}
+
+/* 3. One-Day Route */
+.route-text {
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.oneday {
+  padding: 20px 24px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow-x: auto; /* はみ出たときだけ横バーを表示 */
+  flex-shrink: 0; /* 縮ませずに横幅を維持 */
+}
+
+.route {
+  padding-left: 4px;
+  
+}
+
+/* 各スポットの行 */
+.route p {
+  display: grid;
+  align-items: center;
+  margin: 0;
+  padding: 10px 0;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #2c3e50;
+  grid-template-columns: 60px 250px 1fr;
+  align-items: start;
+  gap: 10px;
+}
+
+/* 「09:00」「10:30」の時間バッジ */
+.route-time {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 28px;
+  margin-right: 16px;
+  background-color: #2c3e50;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  border-radius: 14px;
+  flex-shrink: 0;
+}
+
+
+.route-film {
+  flex: 1;
+  font-size: 0.9rem;
+  color: #64748b;
+  font-weight: 400;
+}
+
+
+/** ══════════════════════════════════════════
+     PAGE NAV BAR (Previous / Next)
+══════════════════════════════════════════ **/
+
+.page-nav {
+  background-color: #2c3e50;
+  padding: 14px 40px;               /* footer(30px 40px 10px)より縦を狭く */
+  display: flex;
+  justify-content: space-between;   /* Previous を左端、Next を右端に */
+  align-items: center;
+}
+
+.page-nav-btn {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 6px;
+  font-family: sans-serif;
+  font-size: 0.9rem;
+  transition: background 0.2s ease;
+}
+
+.page-nav-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
 
 /** ══════════════════════════════════════════
      Footer
@@ -589,7 +900,6 @@ body {
 
 
 footer {
-  margin-top: 60px;
   background-color: #2c3e50;
   padding: 30px 40px 10px 40px;  
   border-top: 1px solid #ddd;

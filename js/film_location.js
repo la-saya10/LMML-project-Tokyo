@@ -1,4 +1,3 @@
-// ① ここを一番上に足す
 document.addEventListener("DOMContentLoaded", function () {
   const params = new URLSearchParams(window.location.search);
   const id = params.get("id");
