@@ -291,9 +291,9 @@ const locations = {
         title: "Rainbow Bridge",
         images: ["bridge4.jpg", "bridge_2.jpg", "bridge_3.jpg"],
         qr_image:["../assets/img/QR_rainbow.png"],
-        near_station: [""],
-        best_time: [""],
-        admission: [""],
+        near_station: ["About a 10–15-minute walk from Odaiba-kaihinkōen Station"],
+        best_time: ["In the evening"],
+        admission: ["Free to visit"],
         texts: {
             brief:  {
                     beginner:"Rainbow Bridge is a big bridge in Tokyo that connects the Shibaura area with the Odaiba area, and its name means “bridge of a rainbow,” a name the public chose in a naming contest, while its official name is the Tokyo Port Connecting Bridge.", 
@@ -314,7 +314,7 @@ const locations = {
             year:"2019",
             address: "3-30, Kaigan, Minato",
             scene: "Hodaka takes a ferry to Tokyo, and with barely any money left",
-            angle: ""
+            angle: "Shot from Odaiba Beach in Odaiba Seaside Park, with Tokyo Tower in the background."
         },
         fun_fact: ['When Rainbow Bridge opened in 1993, its cable lighting, which shifts between white, green, and pink, was the first of its kind on any bridge in the world.']
         },
@@ -329,12 +329,12 @@ const locations = {
 
         texts: {
             brief:    { 
-                    beginner: "Salon de Thé Rond is a café located on the second floor of the National Art Center, Tokyo, in the Roppongi area.", 
-                    general: "Salon de Thé Rond sits atop one of two cone structures inside the National Art Center in Roppongi, Tokyo, designed by architect Kisho Kurokawa.", 
-                    expert: "Salon de Thé Rond is on the second floor of the National Art Center, Tokyo. It is built on top of one of the museum’s famous upside-down concrete cones, which is one of the main features of Kisho Kurokawa’s design." },
+                    beginner: "Salon de Thé ROND is a round tea room on the second floor of the National Art Center in Roppongi, Tokyo, where it sits on top of a giant upside-down cone as if it were floating, and it is also known as the café where a date takes place in the film Your Name.", 
+                    general: "Salon de Thé ROND is a tea salon on the second floor of the National Art Center, Tokyo, serving tea, coffee, cakes, macarons, sandwiches, and wine, and its name comes from the French word for 'circle' because of its round shape.", 
+                    expert: "Salon de Thé ROND occupies the circular space atop one of two inverted cones in the atrium of the National Art Center, Tokyo, directly in front of the second-floor exhibition rooms, in a building designed by Kisho Kurokawa (1934–2007) and opened in 2007." },
             standard: { 
-                    beginner: "Salon de Thé Rond is a café inside the National Art Center, Tokyo. It is located on the second floor of the building, and no museum ticket is required to visit, making it a nice spot to rest during a day of sightseeing.", 
-                    general: "Salon de Thé Rond is", 
+                    beginner: "In Your Name., the high school student Taki goes on a date with Okudera, his older co-worker, at this museum, and director Makoto Shinkai has explained that he chose the café as a setting slightly too grown-up for a high school date, which helps show who Taki is.", 
+                    general: "The tea room is a circular space with a kitchen at its center and 82 seats around it, arranged as rectangular tables set in a circle with oak Wishbone chairs, in an interior stripped of decoration so that attention stays on the architecture, while the whole space is encircled by the building's large hall and curved glass facade.", 
                     expert: "..." },
             indepth:  { 
                     beginner: "Salon de Thé Rond is a café inside the National Art Center, Tokyo, a large art museum in the Roppongi area. The building itself was designed by a well-known Japanese architect, and its most striking feature is a pair of giant, upside-down cone-shaped structures inside the main hall. The café sits right on top of one of these cones, so diners are seated in a circle around a kitchen at the center.", 
