@@ -141,7 +141,7 @@ const locations = [
 
 const markers = [];
 
-// マーカーの作成（古いクリック処理は削除済み）
+
 locations.forEach((loc) => {
   const popupHtml = `
     <div class="lmml-popup">
