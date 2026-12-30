@@ -163,12 +163,12 @@ locations.forEach((loc) => {
 const narratives = {
   history: {
     title: "01. Historical Timeline",
-    description: "Explore Tokyo through time, from its historic landmarks and traditional heritage to its modern architecture and contemporary cityscape.",
+    description: "Explore all the 15 locations through time, from its historic landmarks and traditional heritage to its modern architecture and contemporary cityscape.",
     order: [13, 5, 10, 11, 7, 12, 4, 0, 14, 1, 9, 8, 3, 2, 6],
   },
   time: {
     title: "02. The City as a Character",
-    description: "Step into the world of the films and explore Tokyo through the eyes of a high school student, just like the protagonists of these films.",
+    description: "Step into the world of the films and explore 6 locations through the eyes of a high school student, just like the protagonists of these films.",
     order: [2, 7, 8, 0, 3, 11],
   }
 };
