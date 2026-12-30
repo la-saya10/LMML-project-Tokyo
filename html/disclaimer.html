@@ -6,6 +6,8 @@
   <title>Disclaimer</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/theme.css">
+  <script src="../js/theme.js"></script>
 </head>
 
 
@@ -28,6 +30,10 @@
     <li class="dropdown"><a href="documentation.html">Documentation</a></li>
     <li class="dropdown"><a href="#">Disclaimer</a></li>
   </ul>
+  <div class="theme-switch">
+    <button type="button" onclick="setTheme('classic')">Real</button>
+    <button type="button" onclick="setTheme('modern')">Drawn</button>
+  </div>
 </nav>
 
 
@@ -77,10 +83,25 @@
             <a href="https://www.photo-ac.com/">PhotoAC</a>
         </section>
 
-        <h2 class="h4 mb-3">Use of Generative AI</h2>
+        <h2 class="h4 mb-3">Use of LLM</h2>
         <section class="mb-5 disclaimer-intro">
             <p>
-                Artificial Intelligence was used 
+                In this project, LLM was used for the following purposes:
+            </p>
+
+            <ul>
+                <li>Debugging code and answering questions about how to write HTML, CSS and JavaScript.</li>
+                <li>
+                    One-day Route. I chose the 15 locations and the narratives. I discussed with the LLM 
+                    how to arrange them into a route that can be completed in one day, and I made the final 
+                    choice of the orde
+                </li>
+                <li>Proofreading the texts written for the locations.</li>
+            </ul>
+            <p>
+                The choice of the locations, the narratives, the metadata model, the content of 
+                the texts and the design choices are the author's own work. Suggestions from the 
+                AI tool were reviewed, tested and adapted by the author before being used.
             </p>
         </section>
 

@@ -6,6 +6,8 @@
   <title>Documentation</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/theme.css">
+  <script src="../js/theme.js"></script>
 </head>
 
 
@@ -28,43 +30,186 @@
     <li class="dropdown"><a href="#">Documentation</a></li>
     <li class="dropdown"><a href="disclaimer.html">Disclaimer</a></li>
   </ul>
+  <div class="theme-switch">
+    <button type="button" onclick="setTheme('classic')">Real</button>
+    <button type="button" onclick="setTheme('modern')">Drawn</button>
+  </div>
 </nav>
 
 
 
 
-<div disclaimer-container>
-    <h1 class="disclaimer-title">Documentation</h1>
+<div documentation-container>
+    <h1 class="documentation-title">Documentation</h1>
     
 
-    <div class="disclaimer-page">
-        <h2 class="h4 mb-3">The purpose of this project</h2>
-        <section class="mb-5 disclaimer-intro">
+    <div class="documentation-page">
+        <h2 class="h4 mb-3">Overview</h2>
+        <section class="mb-5 documentation-intro">
+            <h3 class="h4 mb-3">What this site is</h3>
+            <p class="mb-5">
+                <em>Real Tokyo, Drawn Tokyo</em> is a companion guide for visitors who want to see the
+                real places behind three animated films by Makoto Shinkai: <em>Your Name.</em>,
+                <em>Weathering with You</em> and <em>Suzume</em>. It collects 15 locations in
+                Tokyo that can be visited in a single day, and shows each one next to the
+                scene it inspired.
+            </p>
+
+
+            <h3 class="h4 mb-3">Choice of films</h3>
+            <p class="mb-3">
+                This project focuses on three films by Makoto Shinkai: <em>Your Name.</em>, <em>Weathering with You</em>
+                and <em>Suzume</em>. Each of them faithfully depicts real places in Tokyo, and Shinkai is known for
+                weaving actual locations into his stories. As he puts it in an interview: "When painting a landscape, you don't
+                simply trace the photograph as it is. You leave out certain details and add others in subtle ways that
+                viewers might not even notice." Using his films as a guide, visitors can stand in the real places and
+                spot the subtle differences he introduces on purpose.
+            </p>
+
+        </section>
+
+
+        <h2 class="h4 mb-3">Locations and itinerary</h2>
+        <section class="mb-5 documentation-intro">
+            <h3 class="h4 mb-3">Choice of the 15 locations</h3>
+            <p>The locations were chosen according to these criteria:</p>
+            <ul class="mb-5">
+                <li>They appear in at least one of the three films.</li>
+                <li>They are real places in Tokyo that visitors can reach on foot or by public transport.</li>
+                <li>Together, they can be visited in a single day.</li>
+                <li>They have a history and are documented well enough to provide meaningful information</li>
+            </ul>
+
+            <h3 class="h4 mb-3">The One-day itinerary</h3>
+            <p class="mb-3">
+                The itinerary is arranged geographically to minimize unnecessary travel and backtracking. 
+                It starts in Asakusa and Ueno, moves south towards Tokyo Station and the Tokyo Bay area, 
+                and then continues west through Roppongi, the Olympic Stadium area, and Shinjuku before 
+                ending in Shibuya.
+            </p>
+
+        </section>
+
+        <h2 class="h4 mb-3">Narratives</h2>
+        <section class="mb-5 documentation-intro">
+            <h3 class="h4 mb-3">Historical Timeline</h3>
+            <p class="mb-5">
+                The 15 locations are ordered by the dates when the physical structures themselves 
+                were built, from oldest to newest, rather than by the historical origins or 
+                establishment of the sites. This distinction matters because many sites have a much 
+                longer history than their current buildings suggest. For example, a shrine or temple 
+                may have been founded centuries ago, yet its present buildings may have been rebuilt 
+                after fires, wars, or natural disasters. By using construction dates, the timeline 
+                lets visitors see how the architecture of each location reflects its own period, and 
+                compare how the sites differ in age and style.
+            </p>
+
+            <h3 class="h4 mb-3">The City as a Character</h3>
+            <p class="mb-3">
+                The six locations are arranged by time of day, following an ordinary weekday of a high school 
+                student in Tokyo. Each location has a time-of-day label (for example, Morning, Late Morning, 
+                After School). I chose this narrative because the protagonists of all three films are high 
+                school students, and whether a visitor is from Japan or from abroad, it is interesting to 
+                follow a day in the life of a high schooler like the characters in the films.
+        </section>
+
+        <h2 class="h4 mb-3">Page by Page</h2>
+        <section class="mb-5 documentation-intro">
             <p>
-                Write here
+                The site has six pages, and each one has its own purpose and a layout that suits it. All pages
+                share the same navigation bar at the top, so visitors can move between them at any time. The
+                list below describes what each page contains and how it is arranged.
+            </p>
+            
+            <p class="doc-item"><strong>Cover</strong>Introduces the project, the three selected films and the two narratives.</p>
+            <p class="doc-item"><strong>Map</strong>Places the map on the left and two narrative buttons on the right; the content below the buttons changes according to the selected narrative.</p>
+            <p class="doc-item"><strong>Locations</strong>Lists the 15 locations covered by the site, split across two pages.</p>
+            <p class="doc-item"><strong>About</strong>Introduces the project and its author, summarises the three featured films and suggests a one-day route through all 15 locations. The page is kept plain, without elaborate decoration and this layout stays in Documentation and Disclaimer pages too.</p>
+            <p class="doc-item"><strong>Documentation</strong>Explains the choices behind the site. Each topic has its own section with a clear heading.</p>
+            <p class="doc-item"><strong>Disclaimer</strong>States the academic purpose of the project, copyright, image credits, the use of LLM and the accuracy of the information.</p>
+
+
+        </section>
+
+        <h2 class="h4 mb-3">Texts</h2>
+        <section class="mb-5 documentation-intro">
+            <p>
+               Each location has a set of nine texts, arranged in a 3×3 grid. Length has three levels: Brief, 
+               Standard and In-depth. Level also has three: Beginner, General and Expert. The levels differ in 
+               tone: Beginner texts are written in plain English, General texts in a neutral register, and Expert 
+               texts in a more technical tone. Visitors can combine any length with any level by using the Length 
+               and Level buttons.
+            </p>
+
+            <p>
+                The text buttons show every option at once and highlight the selected button with a colour, so 
+                visitors can see at a glance which length and level the current text has.
             </p>
         </section>
 
 
-        <h2 class="h4 mb-3">Copyright</h2>
-        <section class="mb-5 disclaimer-intro">
-            <p>
-                Write here
-            </p>
-        </section>
 
-        <h2 class="h4 mb-3">Image credits</h2>
-        <section class="mb-5 disclaimer-intro">
-            <p>
-                Write here
+        <h2 class="h4 mb-3">Themes and typography</h2>
+        <section class="mb-5 documentation-intro">
+            <p class="mb-5">The site has two themes that the visitor can switch on every page. A theme changes 
+                typography, colours, background, margins and the order of the elements on the page. 
+                It never changes the content: the same texts, images and metadata appear in both themes.
             </p>
-        </section>
 
-        <h2 class="h4 mb-3">Use of AI</h2>
-        <section class="mb-5 disclaimer-intro">
+            <h3 class="h4 mb-3">Theme 1 - Real</h3>
             <p>
-                Write here
+                This theme shows the Tokyo that visitors can walk through. It is designed like a printed 
+                guidebook: calm, easy to read and focused on the real places.
             </p>
+
+            <p class="doc-item border-0"><strong>Background</strong><span>A plain cream colour recalls the covers of <em>Chikyu no Arukikata</em> (Globe-Trotter Travel Guidebook), a famous Japanese guidebook series, and is softer on the eyes than pure white.</span></p>
+            <div class="poster-row guidebook-row">
+                <figure>
+                    <img src="../assets/img/20220906-113221-71cc240c.jpg" alt="Cover of the Japan guidebook: Mount Fuji and cherry blossoms on a cream background">
+                    <figcaption>Japan (2023–24)</figcaption>
+                </figure>
+                <figure>
+                    <img src="../assets/img/guidebook1.jpg" alt="Cover of the Italy guidebook: a Venetian canal with gondolas on a cream background">
+                    <figcaption>Italy (2024–25)</figcaption>
+                </figure>
+            </div>
+            <p class="doc-item"><strong>Colours</strong><span>Navy is used for the navigation bar, headings and selected buttons. It contrasts clearly with the cream and does not compete with the photographs.</span></p>
+            <p class="doc-item"><strong>Typography</strong><span>Headings use Georgia, a serif typeface that recalls printed books. Longer texts use a sans-serif typeface, which stays clear on screen.</span></p>
+            <p class="doc-item"><strong>Photographs</strong><span>Photographs of the locations keep their original colours, so that visitors can recognise the places when they arrive.</span></p>
+            <p class="doc-item mb-5"><strong>Layout</strong><span>The map and the photographs come first, on the left, and the explanations follow on the right, so that visitors see the place before they read about it.</span></p>
+
+            <h3 class="h4 mb-3">Theme 2 - Drawn</h3>
+            <p>
+                This theme shows the Tokyo of the films, while Theme 1 shows the Tokyo that visitors can walk 
+                through. Together they reflect the two halves of the title, <em>Real Tokyo, Drawn Tokyo</em>.
+            </p>
+
+            <p>
+                <strong>Background.</strong> The page fades from blue sky to sunset, because the sky is a key 
+                visual element in all three films. Their posters already show this: the sky fills most of 
+                the space behind the characters.
+            </p>
+
+            <div class="poster-row">
+                <figure>
+                    <img src="../assets/img/yourname_poster.jpg" alt="Poster of Your Name.: a comet crosses a bright blue sky with white clouds">
+                    <figcaption><em>Your Name.</em><br>A comet across a blue sky</figcaption>
+                </figure>
+                <figure>
+                    <img src="../assets/img/weatheringwithyou_poster.jpg" alt="Poster of Weathering with You: sunlight breaks through rain clouds">
+                    <figcaption><em>Weathering with You</em><br>Sunlight through rain clouds</figcaption>
+                </figure>
+                <figure>
+                    <img src="../assets/img/suzume_poster.jpg" alt="Poster of Suzume: a sunset, a blue sky and a starry sky around an open door">
+                    <figcaption><em>Suzume</em><br>Sunset, daylight and stars in one sky</figcaption>
+                </figure>
+            </div>
+
+            <p class="doc-item"><strong>Colours</strong><span>Yellow recalls sunlight breaking through the clouds and marks the selected buttons. The indigo and purple behind the film list on the Cover recall twilight, a key moment in <em>Your Name.</em></span></p>
+            <p class="doc-item"><strong>Outlines</strong><span>Thick outlines and solid shadows follow the look of animation, where shapes are drawn with lines and shaded in flat colours.</span></p>
+            <p class="doc-item"><strong>Typography</strong><span>M PLUS Rounded 1c, a rounded typeface made in Japan, feels softer and closer to handwriting than the Georgia headings of Theme 1.</span></p>
+            <p class="doc-item"><strong>Photographs</strong><span>Colours are more vivid on the Cover and in the Locations list, but stay unchanged on each location's own page.</span></p>
+            <p class="doc-item"><strong>Layout</strong><span>The Cover, Map and location pages swap left and right, as if the drawn city were a mirror image of the real one.</span></p>
         </section>
 
     </div>
