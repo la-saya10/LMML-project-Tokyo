@@ -1,0 +1,199 @@
+/* Modern で使う丸いフォント（@import は必ずファイルの一番上に書く） */
+@import url("https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap");
+
+/** ══════════════════════════════════════════
+     THEME BUTTONS
+══════════════════════════════════════════ **/
+
+/* ナビバーの右端に置く */
+.theme-switch {
+  position: absolute;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+}
+
+.theme-switch button {
+  padding: 4px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: transparent;
+  color: #ffffff;
+  font-family: sans-serif;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.theme-switch button:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* 選択中のテーマのボタン */
+html[data-theme="classic"] .theme-switch button:first-child,
+html[data-theme="modern"] .theme-switch button:last-child {
+  background: #ffffff;
+  color: #2c3e50;
+}
+
+/* 狭い画面ではメニューの下に置く */
+@media (max-width: 1150px) {
+  .theme-switch {
+    position: static;
+    margin: 12px auto 0;
+  }
+}
+
+
+/** ══════════════════════════════════════════
+     MODERN THEME
+══════════════════════════════════════════ **/
+
+/* イメージ：アニメの中の東京（青空、黒い輪郭線、丸い文字、日差しの黄色） */
+html[data-theme="modern"] {
+  --ink: #1b2559;      /* 濃い藍：輪郭線、見出し */
+  --nav: #1f5fae;      /* 空の青：nav bar */
+  --accent: #ffd84d;   /* 日差しの黄色：選択中のボタン */
+  --pink: #ff8fab;     /* 夕焼けのピンク：飾り */
+}
+
+/* ---------- 色 ---------- */
+
+/* 背景：上から青空 → 白い雲 → 夕焼け */
+html[data-theme="modern"] body {
+  background: linear-gradient(#8fd0f5 0%, #d9f0fb 55%, #ffe6d9 100%) fixed !important;
+}
+
+html[data-theme="modern"] :is(.navbar, .page-nav, footer) {
+  background-color: var(--nav);
+}
+
+html[data-theme="modern"] .navbar {
+  box-shadow: 0 4px 0 var(--ink);
+}
+
+html[data-theme="modern"] :is(.map-title h1, .location-title h1, .about-title, .documentation-title, .disclaimer-title, .location-header h1, .set h4, .metadata-set h4, .fun-fact-set h4, .qr-caption) {
+  color: var(--ink);
+}
+
+html[data-theme="modern"] :is(.narrative-btn, .length-btn, .level-btn, .page-btn, .filter-btn).active {
+  background-color: var(--accent);
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+/* Cover：写真に空色と夕焼け色を重ねる */
+html[data-theme="modern"] .main-visual {
+  background-image: linear-gradient(rgba(31, 95, 174, 0.35), rgba(255, 143, 171, 0.35)), url("../img/tokyo.jpg");
+}
+
+html[data-theme="modern"] .visual-text {
+  background: rgba(27, 37, 89, 0.75);
+}
+
+html[data-theme="modern"] :is(.intro, .tour) {
+  background-color: rgba(255, 255, 255, 0.55);
+}
+
+/* Featured Films：黄昏時の空 */
+html[data-theme="modern"] .film-intro {
+  background: linear-gradient(#1b2559, #5b3f8c);
+}
+
+html[data-theme="modern"] .film-intro :is(.film-no, .film-year) {
+  color: #ffffff;
+}
+
+html[data-theme="modern"] :is(.film-list, .film-row) {
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+/* 一覧の写真を少し鮮やかにする */
+html[data-theme="modern"] .item-raw-img {
+  filter: saturate(1.25);
+}
+
+/* ---------- フォント：丸い文字 ---------- */
+html[data-theme="modern"] :is(body, h1, h2, h3, h4, h5, p, button, .navbar, .page-nav-btn, .location-header, .intro-title, .selected-films, .guided-tour) {
+  font-family: "M PLUS Rounded 1c", "Trebuchet MS", sans-serif;
+}
+
+html[data-theme="modern"] h1 {
+  font-weight: 800;
+}
+
+/* ---------- 形：セル画のような輪郭線と、ぼかさない影 ---------- */
+html[data-theme="modern"] :is(.about-page, .documentation-page, .disclaimer-page, .item-wrapper, .map-wrap, #info-box, .nara1, .nara2, .visual-text, .entity-table) {
+  border: 3px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+html[data-theme="modern"] :is(.narrative-btn, .map-button .btn, .length-btn, .level-btn, .page-btn, .item-description a, .link-row-index a) {
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  color: var(--ink);
+}
+
+html[data-theme="modern"] :is(.map-button .btn, .item-description a, .link-row-index a):hover {
+  background-color: var(--accent);
+  color: var(--ink);
+}
+
+/* 見出し：黄色いマーカーを引く */
+html[data-theme="modern"] :is(.map-title h1, .location-title h1, .about-title, .documentation-title, .disclaimer-title) {
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 16px;
+  background: linear-gradient(transparent 62%, var(--accent) 62%);
+}
+
+/* About などの小見出し：ピンクの線 */
+html[data-theme="modern"] :is(.about-page, .documentation-page, .disclaimer-page) h2 {
+  color: var(--ink);
+  border-bottom: 3px solid var(--pink);
+}
+
+/* ---------- レイアウト：Classic を鏡に映したように左右を逆にする ---------- */
+
+/* Cover：文章の箱を右側に置く */
+html[data-theme="modern"] .main-visual {
+  justify-content: flex-end;
+  padding-right: 40px;
+}
+
+/* Map：説明を左、地図を右にする */
+html[data-theme="modern"] .map-container {
+  flex-direction: row-reverse;
+  justify-content: space-between;
+}
+
+/* ロケーション詳細：説明を左、写真を右にする */
+html[data-theme="modern"] .location-page {
+  grid-template-columns: 1fr 40%;
+}
+
+html[data-theme="modern"] .location-left {
+  grid-column: 2;
+  border-right: none;
+  border-left: 3px dashed var(--ink);
+}
+
+html[data-theme="modern"] .location-right {
+  grid-column: 1 / 2;   /* 左の列だけに収める */
+  padding-left: 35px;
+}
+
+/* Length / Level のボタンが1行に収まるように詰める */
+html[data-theme="modern"] .buttons {
+  gap: 20px;
+}
+
+html[data-theme="modern"] :is(.length-btn, .level-btn) {
+  padding: 6px 10px;
+}
+
+/* 影が重ならないようにカードの間を空ける */
+html[data-theme="modern"] .narrative-container {
+  gap: 26px;
+}
